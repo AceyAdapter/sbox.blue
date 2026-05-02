@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/kreitzn/.claude/projects/-Users-kreitzn-Documents/memory/**)",
+      "Read(//Users/kreitzn/Documents/GitHub/**)"
+    ]
+  }
+}
